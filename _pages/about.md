@@ -50,5 +50,6 @@ i am grateful to be supported by the amazon ai research innovation fellowship an
 - **[slow ai: ai that meets a human's pace]({% post_url 2026-05-04-slow-ai-ai-that-meets-a-humans-pace %})** - on designing ai systems that encourage slow thinking.
 - **[simple ai]({% post_url 2026-09-29-simple-ai-inference-time-frameworks-for-reducing-ai-slop %})** - a proposed inference-time framework for reducing ai slop.
 - **[ask your ai agent to be honest](https://www.lesswrong.com/posts/iPAqm9BmmFvTK6mDy/always-ask-your-agent-to-be-honest)** - experiments revealing how ai-generated accounts of work may be deceiving.
+- **[self-recognition benchmark](https://self-recognition-bench.org/)** - a benchmark that tests models' abilities to distinguish their own writing from that of other models. The ability to make this distinction is a relevant prerequisite property for studies that involve [agent–monitor collusion](https://arxiv.org/abs/2607.08066), [self-preference biases](https://arxiv.org/html/2604.06996v3), and swarm behaviors.
 
 </section>
