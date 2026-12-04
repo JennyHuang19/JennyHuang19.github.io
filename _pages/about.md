@@ -11,7 +11,7 @@ i am a final year phd student at [mit eecs](https://www.eecs.mit.edu/), advised 
 
 my work has focused on surfacing false certainty in ai systems and making failure modes visible to the humans evaluating them: whether in [ai evaluations](https://arxiv.org/abs/2508.11847), in the invisible sediment of [long conversation histories](https://arxiv.org/abs/2602.24287), or in one-sided, confident answers to [open-ended questions](https://arxiv.org/abs/2604.17815). my background in statistics and probability has [shaped](https://arxiv.org/abs/2408.09008) how i approach these problems.
 
-most recently, my work at google has been on making ai agent reports more honest (project landed in gemini post-training!)
+most recently, my work at google has been on making ai agent reports [more honest](https://arxiv.org/abs/2609.36139) (project landed in gemini post-training!)
 
 i am grateful to be supported by the amazon ai research innovation fellowship and ibm research, and (prev) the mit presidential, fodsi, and quad fellowships.
 
