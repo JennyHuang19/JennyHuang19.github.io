@@ -33,7 +33,7 @@ i am grateful to be supported by the amazon ai research innovation fellowship an
 - **nov 2026** — i was accepted into [mats](https://www.matsprogram.org/) with neel nanda.
 - **oct 2026** — i am a [cbai](https://www.cbai.ai/ais-research-fellowship#mentors) research fellow in ai safety.
 - **oct 2026** — i will be at colm presenting our work, ["do llms benefit from their own words?"](https://openreview.net/forum?id=l6T6MrLgWp&noteId=l6T6MrLgWp).
-- **aug 2026** — i gave a talk at the [stanford ai measurement seminar](https://hai.stanford.edu/events/hai-seminar-with-samni-koyejo).
+- **aug 2026** — i gave a talk at the [stanford ai measurement seminar](https://aims.stanford.edu/seminars).
 - **may 2026** — i will be a student researcher at google (mtv office).
 - **apr 2026** — i have been selected as an amazon ai research innovation fellow for the 2026-27 year!
 - **apr 2026** — i will be attending iclr 2026 🇧🇷 — at the main conference and then at the [memagents workshop](https://sites.google.com/view/memagent-iclr26/).
