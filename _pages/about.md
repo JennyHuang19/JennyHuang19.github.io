@@ -30,7 +30,7 @@ i am grateful to be supported by the amazon ai research innovation fellowship an
 <section id="recent-news" markdown="1">
 
 ## recent news
-- **nov 2026** - i was accepted into [mats](https://www.matsprogram.org/) with neel nanda.
+- **nov 2026** — i was accepted into [mats](https://www.matsprogram.org/) with neel nanda.
 - **oct 2026** — i am a [cbai](https://www.cbai.ai/ais-research-fellowship#mentors) research fellow in ai safety.
 - **oct 2026** — i will be at colm presenting our work, ["do llms benefit from their own words?"](https://openreview.net/forum?id=l6T6MrLgWp&noteId=l6T6MrLgWp).
 - **aug 2026** — i gave a talk at the [stanford ai measurement seminar](https://hai.stanford.edu/events/hai-seminar-with-samni-koyejo).
